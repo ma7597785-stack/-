@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تم الطلب</title>
+
+<style>
+body {
+  margin:0;
+  font-family:Arial;
+  background:#0f0f0f;
+  color:#fff;
+  text-align:center;
+}
+
+/* Box */
+.box {
+  margin-top:100px;
+  padding:20px;
+}
+
+h1 {
+  color:#00c853;
+}
+
+p {
+  color:#ccc;
+}
+
+button {
+  margin-top:20px;
+  padding:12px 20px;
+  background:#d90429;
+  color:#fff;
+  border:none;
+  border-radius:8px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+  <h1>✅ تم تسجيل طلبك</h1>
+  <p id="userNumber"></p>
+
+  <p>سيتم التواصل معك قريبًا</p>
+
+  <button onclick="back()">رجوع</button>
+</div>
+
+<script>
+let phone = localStorage.getItem("phone");
+document.getElementById("userNumber").innerText = "رقمك: " + phone;
+
+function back() {
+  window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>
